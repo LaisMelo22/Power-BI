@@ -1,35 +1,47 @@
-# Portfólio & Projetos em Power BI
+# 📊 Portfólio de Business Intelligence — Power BI
 
-Repositório dedicado a projetos de **Business Intelligence (BI)**, análise exploratória e storytelling com dados desenvolvidos no **Power BI Desktop**, reunindo tanto dashboards completos de portfólio quanto materiais práticos de ETL, modelagem e visualização de dados.
+Coleção de dashboards desenvolvidos em Power BI (com modelagem em Power Query, DAX, design no Figma e interatividade avançada como **painéis retráteis de filtros** e **análise estatística**).
 
-O objetivo central dos projetos é transformar bases de dados brutas em painéis interativos, claros e orientados à tomada de decisão.
-
----
-
-## Projetos em Destaque (`01_Projetos_Finalizados/`)
-
-* **`dashboard_cultura_trends`**: Análise de séries temporais (Google Trends) sobre o interesse pelo cinema brasileiro e MPB em períodos eleitorais e temporadas de premiações, com design de layout prototipado no Figma, medidas DAX de variação percentual e análise regional.
-* **`dashboard_eleicao_saude_mental`**: Estudo estatístico e visual sobre bem-estar emocional durante o período eleitoral a partir de dados primários de pesquisa quantitativa.
-* **`dashboard_comercial_completo`**: Painel gerencial de vendas e e-commerce construído de ponta a ponta (ETL no Power Query, modelagem dimensional, medidas DAX e identidade visual personalizada).
-* **`dashboard_transportadora`**: Monitoramento logístico de entregas, frota, custos operacionais e indicadores de desempenho (KPIs) de transporte.
+>  *Como a maioria das pessoas não tem o Power BI Desktop instalado para abrir arquivos `.pbix`, cada projeto abaixo traz capturas de tela e documentação dos principais insights e filtros aplicados.*
 
 ---
 
-## Competências & Fluxo de Trabalho Aplicados
+##  Projetos Finalizados
 
-* **ETL (Extract, Transform, Load):** Limpeza, padronização, tratamento de tipos e mesclagem de consultas com **Power Query (Linguagem M)**.
-* **Modelagem de Dados:** Estruturação de tabelas fato e dimensão (*Star Schema*) e gerenciamento de relacionamentos.
-* **Análise & Cálculos (DAX):** Criação de medidas dinâmicas, colunas calculadas, KPIs e funções de inteligência de tempo.
-* **Data Visualization & UI:** Prototipação de planos de fundo no **Figma**, escolha de paleta de cores, hierarquia visual e navegação interativa entre páginas.
+### 1. Consumo Cultural Brasileiro (Google Trends | 2021–2026)
+Análise de interesse de busca por **Cinema Nacional** e **Música Brasileira** em períodos de Oscar e períodos eleitorais (incluindo 2026), com testes estatísticos (`t` e `p-valor`) e visão regional.[cite: 1, 2]
 
-**Tecnologias:** Power BI Desktop • DAX • Power Query (M) • Figma • Excel / CSV
+![Consumo Cultural Brasileiro](./assets/cultura_pagina1.png)
+
+* **Destaques:** Comparativo pré e pós-corrida do Oscar, efeito do período eleitoral e mapa de interesse regional + tópicos em ascensão[cite: 1, 2].
+* [Ver documentação completa e todas as telas](./01_Projetos_Finalizados/Consumo_Cultural_Brasileiro/README.md)
 
 ---
 
-## Estrutura do Repositório
+### 2. Logística — Performance de Transportes (OTD)
+Acompanhamento de **On-Time Delivery (OTD)**, ranking de desvios de entrega e árvore de **Análise de Causa Raiz** por transportadora.[cite: 3]
 
-```text
-├── 01_Projetos_Finalizados/       # Dashboards completos (.pbix) prontos para portfólio
-├── 02_Aulas_e_Etapas_Praticas/    # Projetos divididos por etapas de desenvolvimento (ETL, visual e interatividade)
-├── 03_Bases_de_Dados_Gerais/      # Arquivos .xlsx, .csv e .pdf utilizados nos exercícios e modelagens
-└── 04_Materiais_de_Apoio/         # Apostila completa em PDF, documentação e guias rápidos de recursos
+![Dashboard Logística](./assets/logistica_geral.png)
+
+* **Destaques:** Filtros dinâmicos por transportadora, mês e tipo de frete (Convencional/Urgente), destacando o impacto de desvios como *Extravio* e *Avaria*[cite: 3, 4].
+* [Ver documentação completa e comparativo com filtro](./01_Projetos_Finalizados/Logistica_Transportes/README.md)
+
+---
+
+### 3. Nexa Core — Computadores & Inovação
+Dashboard de vendas e faturamento para a loja fictícia **Nexa Core**, focado em experiência de usuário limpa com **painel retrátil de filtros** (canal Físico/Online e região).[cite: 5]
+
+![Dashboard Nexa Core](./assets/nexacore_painel.png)
+
+* **Destaques:** Receita, produtos vendidos, ticket médio, quantidade de clientes, faturamento por marca e distribuição geográfica global[cite: 5].
+* [Ver documentação completa](./01_Projetos_Finalizados/Nexa_Core/README.md)
+
+---
+
+### 4. Saúde Mental no Período Eleitoral (Pesquisa Própria)
+Análise baseada em **coleta primária via Google Forms** (81 respondentes, de 06 a 09/10/2026), cruzando faixa etária, interesse político, nível de estresse e sentimentos predominantes.[cite: 6]
+
+![Saúde Mental no Período Eleitoral](./assets/saude_mental_geral.png)
+
+* **Destaques:** Painel retrátil de filtros (faixa etária, sentimento e nível de estresse), treemap de sentimentos e curva *Interesse × Estresse*[cite: 6, 7].
+* [Ver documentação completa e painel de filtros](./01_Projetos_Finalizados/Saude_Mental_Eleitoral/README.md)
