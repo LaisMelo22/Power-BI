@@ -1,4 +1,4 @@
-# 📊 Portfólio de Business Intelligence — Power BI
+# Portfólio de Business Intelligence — Power BI
 
 Coleção de dashboards desenvolvidos em Power BI (com modelagem em Power Query, DAX, design no Figma e interatividade avançada como **painéis retráteis de filtros** e **análise estatística**).
 
