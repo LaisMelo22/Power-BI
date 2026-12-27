@@ -2,7 +2,6 @@
 
 Coleção de dashboards desenvolvidos em Power BI (com modelagem em Power Query, DAX, design no Figma e interatividade avançada como **painéis retráteis de filtros** e **análise estatística**).
 
->  *Como a maioria das pessoas não tem o Power BI Desktop instalado para abrir arquivos `.pbix`, cada projeto abaixo traz capturas de tela e documentação dos principais insights e filtros aplicados.*
 
 ---
 
